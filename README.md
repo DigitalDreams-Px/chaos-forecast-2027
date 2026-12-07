@@ -1,10 +1,10 @@
 # chaos-forecast-2027
 
-[![The 2027 Chaos Forecast Open](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b.svg)](https://make.fun/c/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
-[![Rank](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/DigitalDreams-Px/chaos-forecast-2027/rank.svg)](https://make.fun/c/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
-[![Reward](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/DigitalDreams-Px/chaos-forecast-2027/reward.svg)](https://make.fun/c/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
+[![The 2027 Chaos Forecast Open](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b.svg)](https://make.fun/bounty/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
+[![Rank](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/DigitalDreams-Px/chaos-forecast-2027/rank.svg)](https://make.fun/bounty/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
+[![Reward](https://make.fun/badge/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b/DigitalDreams-Px/chaos-forecast-2027/reward.svg)](https://make.fun/bounty/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b)
 
-Entry for [The 2027 Chaos Forecast Open](https://make.fun/c/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b) — a single line forecasting how chaotic the 2027 economic crisis will be.
+Entry for [The 2027 Chaos Forecast Open](https://make.fun/bounty/u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b) — a single line forecasting how chaotic the 2027 economic crisis will be.
 
 ## The line
 
